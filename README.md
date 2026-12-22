@@ -26,3 +26,15 @@ La page `excel.html` affiche les données de `assets/excel.xlsx` sous forme de t
 Pour remplacer le classeur, remplacez `assets/excel.xlsx`, puis, depuis la racine du site, exécutez `python3 tools/generer_excel.py`. Publiez aussi le fichier `excel.html` régénéré. Le générateur utilise la première ligne de chaque feuille comme en-tête. Il ne reproduit pas la mise en forme Excel, les graphiques ou les calculs. Les dates stockées comme nombres peuvent apparaître sous forme de numéros de série.
 
 Attention : sur un site public, le classeur et toutes les données affichées sont accessibles aux visiteurs. Vérifiez le contenu avant publication.
+
+## Trier les tableaux
+
+Dans « Classeur Excel », cliquez sur un titre de colonne pour trier par ordre croissant. Cliquez à nouveau pour inverser l’ordre. Le bouton « Ordre initial » rétablit l’ordre du fichier. Chaque feuille conserve son propre tri pendant la visite.
+
+Le tri fonctionne dans le navigateur avec JavaScript et ne nécessite aucun serveur sur GitHub Pages. Il ne modifie pas le fichier Excel téléchargeable. Sans JavaScript, les tableaux restent consultables dans leur ordre initial.
+
+## Filtrer les tableaux
+
+Saisissez du texte sous un titre de colonne pour afficher les lignes correspondantes. Les filtres de plusieurs colonnes se combinent. La recherche ignore les majuscules et les accents. Le nombre de lignes visibles est indiqué au-dessus du tableau. « Effacer les filtres » affiche de nouveau toutes les lignes de la feuille, en conservant le tri courant.
+
+Les filtres fonctionnent dans le navigateur avec JavaScript sur GitHub Pages. Ils ne modifient pas le fichier Excel.
